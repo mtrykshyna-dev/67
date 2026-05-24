@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/style_1.css">
+    <title>Document</title>
+</head>
+<body>
+    <div class="loyout_container">
+        <h1><a href="index.html">Оформлення замовлення</a></h1>
+        <div class="cross">
+            <a href="index.html">⛒</a>
+        </div>
+        <form class="form">
+            <div class="field required">
+                <label for="field_name">
+                    <p> ВАШ ПІБ </p>
+                </label>
+                <input type="text" class="control icon_name" id="field_name" placeholder="Введіть ім'я в форматі Іван Франко" required>
+            </div>
+              <div class="field required">
+                <label for="field_email">ВАШ E-MAIL</label>
+                <input type="email" class="control icon_email" id="field_email" placeholder="i.franko@gmail.com" required>
+            </div>
+            <div class="field error required">
+                <label for="field_phone">ВАШ ТЕЛЕФОН</label>
+                <input type="tel" class="control error icon_tel" id="field_phone" required>
+                <p class="error_massage">
+                    Дане поле заповнене неправильно. <br> Тут на одну цифру більше ніж треба 
+                </p>
+            </div>
+            <div class="field">
+                <label>Оплата</label>
+                <label class="radio">
+                    <input type="radio" name="cost" value="card" checked> Картка
+                </label>
+
+                <label class="radio">
+                    <input type="radio" name="cost" value="cash" > При отримані в відділенні
+                </label>
+            </div>
+            <div class="field">
+                <label for="field_city">Ваше місто</label>
+                <select class="control" id="field_city">
+                    <option value="">Введіть зі списку</option>
+                    <option value="Kyiv">Київ</option>
+                    <option value="Lviv">Львів</option>
+                    <option value="Odesa">Одеса</option>
+                    <option value="Dnipro">Дніпро</option>                    
+                </select>
+            </div>
+            <div class="field">
+                <label for="field_city">Ваше відділення</label>
+                <select class="control" id="field_city">
+                    <option value="">Введіть зі списку</option>
+                    <option value="314">№314</option>
+                    <option value="1">№1</option>
+                    <option value="456">№456</option>
+                    <option value="323">№323</option>                    
+                </select>
+            </div>
+            <div class="field">
+                <label for="">Відгук</label>
+                <textarea id="coment" class="control" placeholder="Тут можна залишити ваш відгук"></textarea>
+            </div>
+            <div class="field no_label">
+                <label class="checkbox">
+                    <input type="checkbox">
+                    Погоджуюсь з умовами платформи
+                </label>
+            </div>
+            <footer class="form_action">
+                <button type="reset" class="btn_reset">Скинути</button>
+                <button type="submit" class="btn_submit">Відправити</button>
+            </footer>
+        </form>
+    </div>
+</body>
+</html>
